@@ -1,0 +1,5 @@
+/* style.css */
+p {
+    color: red;       /* Colore del testo rosso */
+    text-transform: uppercase; /* Trasforma il testo in maiuscolo */
+}
